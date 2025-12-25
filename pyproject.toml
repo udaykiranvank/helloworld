@@ -1,0 +1,15 @@
+[project]
+name = "sai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "matplotlib>=3.10.8",
+    "nltk>=3.9.2",
+    "numpy>=2.4.0",
+    "sentence-transformers>=5.2.0",
+    "youtube-transcript-api>=1.2.3",
+    "yt-dlp>=2025.12.8",
+]
